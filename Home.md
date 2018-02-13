@@ -1,1 +1,1 @@
-Welcome to the Summer  School  on  Educational  Technologies  and  Serious  Games!
+## Welcome to the Summer  School  on  Educational  Technologies  and  Serious  Games!
